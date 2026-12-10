@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6665d66f247be6a832210e185af5e251, type: 3}
+  m_Name: CH_toasterino
+  m_EditorClassIdentifier:
+  id: "toasterino"
+  displayName: "Toasterino Bombastico"
+  description: "Grille-pain explosif : ses toasts d\u00e9collent \u00e0 chaque saut."
+  rarity: 2
+  price: 15000
+  modelPath: "Models/Characters/CH_toasterino"
+  height: 1.57
+  voice: {fileID: 8300000, guid: 9f436a3dbfbc331ac15097671a770828, type: 3}
+  skins:
+  - id: "classic"
+    displayName: "Turquoise"
+    price: 0
+    material: {fileID: 2100000, guid: b93dca4f216579ba3ec46b5617605bbe, type: 2}
+    icon: {fileID: 21300000, guid: 745f9094e4930d02dd88b3ba0b5a1552, type: 3}
+  - id: "retro"
+    displayName: "R\u00e9tro Rouge"
+    price: 2600
+    material: {fileID: 2100000, guid: 5d1c2d61fcc296b886da7cf6ec4b80ad, type: 2}
+    icon: {fileID: 21300000, guid: f71fe7b3ee67910a979f5fd4cc538561, type: 3}

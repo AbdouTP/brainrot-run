@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6665d66f247be6a832210e185af5e251, type: 3}
+  m_Name: CH_bananito
+  m_EditorClassIdentifier:
+  id: "bananito"
+  displayName: "Bananito Bandito"
+  description: "Il vole les pi\u00e8ces\u2026 mais seulement pour toi."
+  rarity: 1
+  price: 6000
+  modelPath: "Models/Characters/CH_bananito"
+  height: 1.76
+  voice: {fileID: 8300000, guid: e7cecdf5882b1975817f1253afe0089a, type: 3}
+  skins:
+  - id: "classic"
+    displayName: "Classique"
+    price: 0
+    material: {fileID: 2100000, guid: b99088c5ce7d76c87620403641cd09bc, type: 2}
+    icon: {fileID: 21300000, guid: 4a442cb47625c6456aadd73bfa160063, type: 3}
+  - id: "ripe"
+    displayName: "Banane Tigr\u00e9e"
+    price: 1600
+    material: {fileID: 2100000, guid: c6501a8eaa52f86b049060707e45ac9e, type: 2}
+    icon: {fileID: 21300000, guid: c2a6b697f1b65479297e8d3a76ff17ce, type: 3}

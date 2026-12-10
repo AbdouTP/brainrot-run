@@ -1,0 +1,35 @@
+{
+    "name": "BrainrotRun",
+    "rootNamespace": "BrainrotRun",
+    "references": [
+        "UnityEngine.UI",
+        "Unity.InputSystem",
+        "UnityEngine.Purchasing",
+        "UnityEngine.Purchasing.Stores"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.inputsystem",
+            "expression": "1.0.0",
+            "define": "BRAINROT_INPUTSYSTEM"
+        },
+        {
+            "name": "com.unity.purchasing",
+            "expression": "[4.0.0,5.0.0)",
+            "define": "BRAINROT_IAP"
+        },
+        {
+            "name": "com.google.ads.mobile",
+            "expression": "8.0.0",
+            "define": "BRAINROT_ADMOB"
+        }
+    ],
+    "noEngineReferences": false
+}

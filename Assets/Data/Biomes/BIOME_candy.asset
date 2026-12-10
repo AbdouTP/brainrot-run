@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f4a534eab3a71df39de9620e2386cdb, type: 3}
+  m_Name: BIOME_candy
+  m_EditorClassIdentifier:
+  id: "candy"
+  displayName: "Candy World"
+  maskBit: 8
+  skyTop: {r: 1.0000, g: 0.5608, b: 0.8235, a: 1.0000}
+  skyHorizon: {r: 1.0000, g: 0.9412, b: 0.9804, a: 1.0000}
+  fogColor: {r: 1.0000, g: 0.8392, b: 0.9412, a: 1.0000}
+  lightColor: {r: 0.9200, g: 0.8659, b: 0.8875, a: 1.0000}
+  ambientColor: {r: 0.5800, g: 0.4675, b: 0.5598, a: 1.0000}
+  lightDirection: {x: -0.35, y: 0.85, z: -0.4}
+  fogStart: 70
+  fogEnd: 190
+  curve: {x: -0.0014, y: 0.0018}
+  roadMaterial: {fileID: 2100000, guid: 4d59723b02dd2f551912227e12dbbf16, type: 2}
+  groundMaterial: {fileID: 2100000, guid: 21287f6619bbbe7067bd6b77c768a511, type: 2}
+  farDecor:
+  - modelPath: "Models/Environment/env_gumdrop_house"
+    weight: 1
+    minX: 8.24
+    maxX: 10.74
+    footprint: 6.48
+    minScale: 0.95
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 0
+  - modelPath: "Models/Environment/env_cupcake"
+    weight: 0.9
+    minX: 8.5
+    maxX: 12
+    footprint: 5.02
+    minScale: 1.2
+    maxScale: 1.6
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_lollipop_tree"
+    weight: 1
+    minX: 8
+    maxX: 11
+    footprint: 3.77
+    minScale: 1
+    maxScale: 1.3
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_lollipop_tree2"
+    weight: 1
+    minX: 8
+    maxX: 11
+    footprint: 3.77
+    minScale: 1
+    maxScale: 1.3
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_donut"
+    weight: 0.7
+    minX: 9
+    maxX: 12
+    footprint: 5.34
+    minScale: 1.3
+    maxScale: 1.7
+    faceRoad: 1
+    randomYaw: 0
+  nearDecor:
+  - modelPath: "Models/Environment/env_candy_cane"
+    weight: 1.3
+    minX: 5.82
+    maxX: 8.32
+    footprint: 1.54
+    minScale: 1
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 0
+  - modelPath: "Models/Environment/env_lollipop_tree"
+    weight: 0.5
+    minX: 6.47
+    maxX: 8.97
+    footprint: 1.74
+    minScale: 0.5
+    maxScale: 0.6
+    faceRoad: 1
+    randomYaw: 1
+  nearSpacing: 10.0
+  nearX: 6.0

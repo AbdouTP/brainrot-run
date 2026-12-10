@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2d9e94aecf5749c9dee284c9f381953, type: 3}
+  m_Name: ShopConfig
+  m_EditorClassIdentifier:
+  chestPrice: 750
+  chestMinCoins: 300
+  chestMaxCoins: 1500
+  freeCoinsAmount: 150
+  freeCoinsPerDay: 3
+  enableRealMoneyPurchases: 0
+  products:
+  - productId: "coins_pack_small"
+    title: "Petit sac de pi\u00e8ces"
+    kind: 0
+    coins: 2500
+    removesAds: 0
+    fallbackPrice: "--"
+  - productId: "coins_pack_medium"
+    title: "Coffre de pi\u00e8ces"
+    kind: 0
+    coins: 7000
+    removesAds: 0
+    fallbackPrice: "--"
+  - productId: "coins_pack_large"
+    title: "Montagne de pi\u00e8ces"
+    kind: 0
+    coins: 16000
+    removesAds: 0
+    fallbackPrice: "--"
+  - productId: "remove_ads"
+    title: "Sans publicit\u00e9s entre les parties"
+    kind: 1
+    coins: 0
+    removesAds: 1
+    fallbackPrice: "--"

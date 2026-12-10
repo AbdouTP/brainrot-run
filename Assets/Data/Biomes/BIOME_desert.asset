@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f4a534eab3a71df39de9620e2386cdb, type: 3}
+  m_Name: BIOME_desert
+  m_EditorClassIdentifier:
+  id: "desert"
+  displayName: "Desert Chaos"
+  maskBit: 4
+  skyTop: {r: 1.0000, g: 0.6196, b: 0.3686, a: 1.0000}
+  skyHorizon: {r: 1.0000, g: 0.9098, b: 0.7608, a: 1.0000}
+  fogColor: {r: 1.0000, g: 0.8510, b: 0.6588, a: 1.0000}
+  lightColor: {r: 0.9200, g: 0.8154, b: 0.6350, a: 1.0000}
+  ambientColor: {r: 0.5800, g: 0.4485, b: 0.3647, a: 1.0000}
+  lightDirection: {x: -0.35, y: 0.85, z: -0.4}
+  fogStart: 70
+  fogEnd: 190
+  curve: {x: 0.0018, y: 0.0012}
+  roadMaterial: {fileID: 2100000, guid: 04d35d0074bd644712cbce6aee5c5e20, type: 2}
+  groundMaterial: {fileID: 2100000, guid: 0cc4562e7058ec3f1bedec86a3144912, type: 2}
+  farDecor:
+  - modelPath: "Models/Environment/env_mesa"
+    weight: 0.8
+    minX: 17
+    maxX: 24
+    footprint: 16.87
+    minScale: 1
+    maxScale: 1.4
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_adobe_house"
+    weight: 1
+    minX: 8.54
+    maxX: 11.04
+    footprint: 6.7
+    minScale: 0.95
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 0
+  - modelPath: "Models/Environment/env_cactus_a"
+    weight: 1.2
+    minX: 8
+    maxX: 12
+    footprint: 3.34
+    minScale: 0.95
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_rock_desert"
+    weight: 0.8
+    minX: 8
+    maxX: 13
+    footprint: 6.86
+    minScale: 1.2
+    maxScale: 2
+    faceRoad: 1
+    randomYaw: 1
+  nearDecor:
+  - modelPath: "Models/Environment/env_cactus_b"
+    weight: 1.2
+    minX: 6.49
+    maxX: 8.99
+    footprint: 1.78
+    minScale: 0.9
+    maxScale: 1.2
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_wooden_sign"
+    weight: 0.6
+    minX: 5.71
+    maxX: 8.21
+    footprint: 2.42
+    minScale: 1
+    maxScale: 1
+    faceRoad: 1
+    randomYaw: 0
+  - modelPath: "Models/Environment/env_rock_desert"
+    weight: 0.5
+    minX: 6.8
+    maxX: 9.3
+    footprint: 2.4
+    minScale: 0.5
+    maxScale: 0.7
+    faceRoad: 1
+    randomYaw: 1
+  nearSpacing: 12.0
+  nearX: 6.3

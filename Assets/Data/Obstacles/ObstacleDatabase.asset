@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f53fb0b5bb7948f1f93154595e118b03, type: 3}
+  m_Name: ObstacleDatabase
+  m_EditorClassIdentifier:
+  obstacles:
+  - id: "barrier_low"
+    prefab: {fileID: 1000000001, guid: aebac2953dddaa4e33f926ca370cca2b, type: 3}
+    kind: 0
+    bottom: 0
+    top: 1.1
+    halfLength: 0.35
+    halfWidth: 1.1
+    canMove: 0
+    biomeMask: 15
+    weight: 1.2
+    minDistance: 0
+  - id: "barrier_high"
+    prefab: {fileID: 1000000001, guid: bb5b14667b1c2e528e9c84617a3bc22a, type: 3}
+    kind: 1
+    bottom: 1.25
+    top: 1.9
+    halfLength: 0.3
+    halfWidth: 1.15
+    canMove: 0
+    biomeMask: 15
+    weight: 1
+    minDistance: 60
+  - id: "crate"
+    prefab: {fileID: 1000000001, guid: b0f6863c0a13fdee0ef80e52d1e67159, type: 3}
+    kind: 0
+    bottom: 0
+    top: 1.13
+    halfLength: 0.7
+    halfWidth: 0.7
+    canMove: 0
+    biomeMask: 15
+    weight: 1
+    minDistance: 0
+  - id: "rock"
+    prefab: {fileID: 1000000001, guid: 6114342258198c37962d5fb4b3348749, type: 3}
+    kind: 0
+    bottom: 0
+    top: 1.16
+    halfLength: 0.83
+    halfWidth: 1
+    canMove: 0
+    biomeMask: 6
+    weight: 1.1
+    minDistance: 0
+  - id: "hole"
+    prefab: {fileID: 1000000001, guid: c13720eb15d57d8ee27a33d11c6efa1e, type: 3}
+    kind: 3
+    bottom: 0
+    top: 0.15
+    halfLength: 1.5
+    halfWidth: 1.15
+    canMove: 0
+    biomeMask: 15
+    weight: 0.7
+    minDistance: 150
+  - id: "wall"
+    prefab: {fileID: 1000000001, guid: c7497b806fd20e206e42fe9e26011cb1, type: 3}
+    kind: 2
+    bottom: 0
+    top: 3.04
+    halfLength: 0.43
+    halfWidth: 1.23
+    canMove: 0
+    biomeMask: 15
+    weight: 1
+    minDistance: 0
+  - id: "tunnel"
+    prefab: {fileID: 1000000001, guid: 9b2617601357ebff8fde180da4afbb4e, type: 3}
+    kind: 1
+    bottom: 1.1
+    top: 1.71
+    halfLength: 1.6
+    halfWidth: 1.25
+    canMove: 0
+    biomeMask: 15
+    weight: 0.8
+    minDistance: 100
+  - id: "car_red"
+    prefab: {fileID: 1000000001, guid: e84b2208403342723cd088396f6f4135, type: 3}
+    kind: 2
+    bottom: 0
+    top: 2.35
+    halfLength: 2.22
+    halfWidth: 1.1
+    canMove: 1
+    biomeMask: 15
+    weight: 0.9
+    minDistance: 0
+  - id: "car_taxi"
+    prefab: {fileID: 1000000001, guid: 325a70bb254208c1874effd625693eea, type: 3}
+    kind: 2
+    bottom: 0
+    top: 2.24
+    halfLength: 2.22
+    halfWidth: 1.1
+    canMove: 1
+    biomeMask: 15
+    weight: 0.8
+    minDistance: 0
+  coinPrefab: {fileID: 1000000001, guid: c4fa5982fe4df0d977b2556c43325154, type: 3}
+  powerUpPrefabs:
+  - {fileID: 1000000001, guid: bb5a0033010b4fad9520dfb67ac70c4e, type: 3}
+  - {fileID: 1000000001, guid: 92cf5e22ae9cd7cbf511a8d65d26c6e3, type: 3}
+  - {fileID: 1000000001, guid: bebbf781f21db6fa4ccd60edf24fdb62, type: 3}
+  - {fileID: 1000000001, guid: 68968bdb3890657149b200be6cd3d929, type: 3}
+  biomeGateModel: "Models/Environment/env_tunnel_arch"
+  roadModel: "Models/Environment/env_road"
+  propsMaterial: {fileID: 2100000, guid: 44385f0b0480db0237755a1c08d4468e, type: 2}
+  movingCarSpeed: 9
+  movingCarActivationDistance: 60

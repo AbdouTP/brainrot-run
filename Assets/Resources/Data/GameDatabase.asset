@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dae346cde55f13d70fbbf67c122b3b1, type: 3}
+  m_Name: GameDatabase
+  m_EditorClassIdentifier:
+  config: {fileID: 11400000, guid: 086461115c8d29ad5a1bc507766e4bf4, type: 2}
+  characters:
+  - {fileID: 11400000, guid: 653f010685b304f496b81c82b45596aa, type: 2}
+  - {fileID: 11400000, guid: 8b122c2468ea1bbf3f06260f11dcf691, type: 2}
+  - {fileID: 11400000, guid: 6934d63de1129431041a4be24dcf3476, type: 2}
+  - {fileID: 11400000, guid: 09c01c065d85af15f31e341dc0652412, type: 2}
+  - {fileID: 11400000, guid: 539a0bfdc0bffc0a0bf990577ca89856, type: 2}
+  - {fileID: 11400000, guid: 4cc7d440bcc1fcb8c96de5bb040e8d7b, type: 2}
+  - {fileID: 11400000, guid: 06e36d940094e8dbb391d856b9b99164, type: 2}
+  - {fileID: 11400000, guid: 1dc63b48b6988e95e6ec74e7cc64837d, type: 2}
+  powerUps:
+  - {fileID: 11400000, guid: 1b8ba1595cc33bdc03975da59e70aab9, type: 2}
+  - {fileID: 11400000, guid: e8e98606d8e85f9dc47bceb96ddc1017, type: 2}
+  - {fileID: 11400000, guid: ceaa230d3a8192c6b0a0bbf04044f0e0, type: 2}
+  - {fileID: 11400000, guid: 360896f5a2864d9e17d1da1b04501079, type: 2}
+  biomes:
+  - {fileID: 11400000, guid: 49690fd2eabd3c04904c2a41b6db066a, type: 2}
+  - {fileID: 11400000, guid: b8b325e7d76bac9b64d18b6f7f7dbf35, type: 2}
+  - {fileID: 11400000, guid: fe33bd9d37a5c948ddca10543b4285fe, type: 2}
+  - {fileID: 11400000, guid: 9cd5b24c3ef24a5a5663b93429d6a0b1, type: 2}
+  obstacles: {fileID: 11400000, guid: 1bce304dec8a16773e11d4b3e9437253, type: 2}
+  missions: {fileID: 11400000, guid: 94dac2e23171831bc5f4af04475fdf40, type: 2}
+  dailyRewards: {fileID: 11400000, guid: 8a569a196628dd79ce817dffbeaaba70, type: 2}
+  shop: {fileID: 11400000, guid: 11d1419dbfcfc687b76b0964d8c78467, type: 2}
+  ads: {fileID: 11400000, guid: 2283015c9543b779957937e9d82e3861, type: 2}
+  audio: {fileID: 11400000, guid: 04ad7482dfcb8aa5fd19d3f8141d169e, type: 2}

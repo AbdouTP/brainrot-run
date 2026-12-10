@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6665d66f247be6a832210e185af5e251, type: 3}
+  m_Name: CH_pinguino
+  m_EditorClassIdentifier:
+  id: "pinguino"
+  displayName: "Pinguino Pizzaiolo"
+  description: "Le seul pingouin qui livre des pizzas en courant."
+  rarity: 2
+  price: 12000
+  modelPath: "Models/Characters/CH_pinguino"
+  height: 1.7
+  voice: {fileID: 8300000, guid: 1c5c68a93154b0f47c87a2d0db0ed1c5, type: 3}
+  skins:
+  - id: "classic"
+    displayName: "Classique"
+    price: 0
+    material: {fileID: 2100000, guid: 58fe55010066b23dd80df2ee1f7c8bf7, type: 2}
+    icon: {fileID: 21300000, guid: 675058a893ff16e350eff26df76cf6e5, type: 3}
+  - id: "royal"
+    displayName: "Pingouin Royal"
+    price: 2600
+    material: {fileID: 2100000, guid: 2930a1e66c2b82af4360b95ce4594201, type: 2}
+    icon: {fileID: 21300000, guid: 3863dfcfb1e48b87038ed7a879519b53, type: 3}

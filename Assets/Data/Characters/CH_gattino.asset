@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6665d66f247be6a832210e185af5e251, type: 3}
+  m_Name: CH_gattino
+  m_EditorClassIdentifier:
+  id: "gattino"
+  displayName: "Gattino Gelato"
+  description: "Mi-chat, mi-glace, 100 % rafra\u00eechissant."
+  rarity: 1
+  price: 4000
+  modelPath: "Models/Characters/CH_gattino"
+  height: 1.78
+  voice: {fileID: 8300000, guid: 1cccc7cdb330812b1e3625e7a5121bda, type: 3}
+  skins:
+  - id: "classic"
+    displayName: "Fraise"
+    price: 0
+    material: {fileID: 2100000, guid: a5431893537d139ee3c9c8a970e71fde, type: 2}
+    icon: {fileID: 21300000, guid: d669ec71dee8036d83802ff15cb56eca, type: 3}
+  - id: "mint"
+    displayName: "Menthe Choco"
+    price: 1600
+    material: {fileID: 2100000, guid: 0fc79e8ab77f07503d436d0d2e53131f, type: 2}
+    icon: {fileID: 21300000, guid: fb90645d70b1967e8cd6bf5f7d35b982, type: 3}

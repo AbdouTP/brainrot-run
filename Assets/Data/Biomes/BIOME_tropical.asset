@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f4a534eab3a71df39de9620e2386cdb, type: 3}
+  m_Name: BIOME_tropical
+  m_EditorClassIdentifier:
+  id: "tropical"
+  displayName: "Tropical World"
+  maskBit: 2
+  skyTop: {r: 0.1529, g: 0.7608, b: 0.9098, a: 1.0000}
+  skyHorizon: {r: 0.9020, g: 1.0000, b: 0.9725, a: 1.0000}
+  fogColor: {r: 0.7490, g: 0.9608, b: 0.9412, a: 1.0000}
+  lightColor: {r: 0.9200, g: 0.8695, b: 0.7252, a: 1.0000}
+  ambientColor: {r: 0.4224, g: 0.5800, b: 0.5548, a: 1.0000}
+  lightDirection: {x: -0.35, y: 0.85, z: -0.4}
+  fogStart: 70
+  fogEnd: 190
+  curve: {x: -0.0016, y: 0.0014}
+  roadMaterial: {fileID: 2100000, guid: 81611af33c5b18cd3c48c1a7712188e0, type: 2}
+  groundMaterial: {fileID: 2100000, guid: 69f67a1eccc2d3d7862c53cd698f8c50, type: 2}
+  farDecor:
+  - modelPath: "Models/Environment/env_palm_tree"
+    weight: 1.2
+    minX: 8.5
+    maxX: 12
+    footprint: 7.13
+    minScale: 0.95
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_palm_tree2"
+    weight: 1.2
+    minX: 8.5
+    maxX: 12
+    footprint: 7.13
+    minScale: 0.95
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_beach_hut"
+    weight: 0.9
+    minX: 8.68
+    maxX: 11.18
+    footprint: 7.66
+    minScale: 0.95
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 0
+  - modelPath: "Models/Environment/env_rock_tropical"
+    weight: 0.7
+    minX: 8
+    maxX: 13
+    footprint: 5.29
+    minScale: 1.2
+    maxScale: 1.8
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_umbrella"
+    weight: 0.6
+    minX: 8
+    maxX: 11
+    footprint: 3.64
+    minScale: 0.95
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 1
+  nearDecor:
+  - modelPath: "Models/Environment/env_surfboard"
+    weight: 1
+    minX: 5.95
+    maxX: 8.45
+    footprint: 0.7
+    minScale: 1
+    maxScale: 1.1
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_umbrella"
+    weight: 0.6
+    minX: 7.09
+    maxX: 9.59
+    footprint: 2.98
+    minScale: 0.8
+    maxScale: 0.9
+    faceRoad: 1
+    randomYaw: 1
+  - modelPath: "Models/Environment/env_rock_tropical"
+    weight: 0.6
+    minX: 6.78
+    maxX: 9.28
+    footprint: 2.35
+    minScale: 0.6
+    maxScale: 0.8
+    faceRoad: 1
+    randomYaw: 1
+  nearSpacing: 13.0
+  nearX: 6.4

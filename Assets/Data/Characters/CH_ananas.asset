@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6665d66f247be6a832210e185af5e251, type: 3}
+  m_Name: CH_ananas
+  m_EditorClassIdentifier:
+  id: "ananas"
+  displayName: "Ananas Astronauta"
+  description: "Revenu de l'espace pour battre ton record."
+  rarity: 3
+  price: 30000
+  modelPath: "Models/Characters/CH_ananas"
+  height: 1.8
+  voice: {fileID: 8300000, guid: d93dec666e3a74661d460d0c98cf17c2, type: 3}
+  skins:
+  - id: "classic"
+    displayName: "Mission Sol"
+    price: 0
+    material: {fileID: 2100000, guid: 9bf4ca1f3d9baeda67820d1d3646a148, type: 2}
+    icon: {fileID: 21300000, guid: 172e9b71cbd50e0aa2f607f3efca88a6, type: 3}
+  - id: "galaxy"
+    displayName: "Galaxie"
+    price: 4000
+    material: {fileID: 2100000, guid: 2300830fd398127cf5a4299921475149, type: 2}
+    icon: {fileID: 21300000, guid: 58b95968fc7f7ac5ab919daa629f81b6, type: 3}

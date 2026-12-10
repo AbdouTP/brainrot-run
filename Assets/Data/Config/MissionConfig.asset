@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aff7b831c39cb7de6aa4e0c9f1d2a62f, type: 3}
+  m_Name: MissionConfig
+  m_EditorClassIdentifier:
+  missionsPerDay: 3
+  templates:
+  - type: 0
+    description: "Ramasse {0} pi\u00e8ces"
+    targets:
+    - 150
+    - 300
+    - 600
+    rewards:
+    - 150
+    - 250
+    - 400
+  - type: 1
+    description: "Cours {0} m en une seule partie"
+    targets:
+    - 500
+    - 1000
+    - 2000
+    rewards:
+    - 150
+    - 250
+    - 450
+  - type: 2
+    description: "Saute {0} fois"
+    targets:
+    - 25
+    - 50
+    - 100
+    rewards:
+    - 120
+    - 200
+    - 350
+  - type: 3
+    description: "Glisse {0} fois"
+    targets:
+    - 20
+    - 40
+    - 80
+    rewards:
+    - 120
+    - 200
+    - 350
+  - type: 4
+    description: "Ramasse {0} bonus"
+    targets:
+    - 3
+    - 6
+    - 10
+    rewards:
+    - 150
+    - 250
+    - 400
+  - type: 5
+    description: "Joue {0} parties"
+    targets:
+    - 3
+    - 5
+    - 8
+    rewards:
+    - 100
+    - 180
+    - 300
+  - type: 6
+    description: "Fais un score de {0} en une partie"
+    targets:
+    - 1500
+    - 4000
+    - 8000
+    rewards:
+    - 200
+    - 300
+    - 500
+  - type: 7
+    description: "Change de voie {0} fois"
+    targets:
+    - 60
+    - 120
+    - 250
+    rewards:
+    - 120
+    - 200
+    - 350
+  - type: 8
+    description: "Ramasse {0} pi\u00e8ces en une partie"
+    targets:
+    - 80
+    - 160
+    - 300
+    rewards:
+    - 150
+    - 250
+    - 400
+  allCompletedBonus: 300

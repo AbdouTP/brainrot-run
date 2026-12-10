@@ -1,0 +1,31 @@
+{
+    "name": "BrainrotRun.Editor",
+    "rootNamespace": "BrainrotRun.Editor",
+    "references": [
+        "BrainrotRun",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "14.0.0",
+            "define": "BRAINROT_URP"
+        },
+        {
+            "name": "com.google.ads.mobile",
+            "expression": "8.0.0",
+            "define": "BRAINROT_ADMOB"
+        }
+    ],
+    "noEngineReferences": false
+}

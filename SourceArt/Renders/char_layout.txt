@@ -1,0 +1,8 @@
+pomodoro:eye_white,pupil,shine,mouth,tongue,glove,teeth,brow,body,body_dark,leaf,leaf_dark,limb,shoe,shoe_accent,accent,accent2
+baguettino:eye_white,pupil,shine,mouth,tongue,glove,teeth,brow,body,body_dark,cut,limb,shoe,shoe_accent,accent,scarf,scarf2
+gattino:eye_white,pupil,shine,mouth,tongue,glove,teeth,brow,body,body_dark,cone,cone_dark,limb,shoe,shoe_accent,nose,ear_in,accent
+bananito:eye_white,pupil,shine,mouth,tongue,glove,teeth,brow,body,body_dark,tip,mask,hat,hat_band,limb,shoe,shoe_accent,scarf,stache
+pinguino:eye_white,pupil,shine,mouth,tongue,glove,teeth,brow,body,body_dark,belly,beak,hat,scarf,limb,shoe,shoe_accent,crust,sauce,cheese,pepperoni
+toasterino:eye_white,pupil,shine,mouth,tongue,glove,teeth,brow,body,body_dark,metal,slot,toast,crust,limb,shoe,shoe_accent,knob
+ananas:eye_white,pupil,shine,mouth,tongue,glove,teeth,brow,body,body_dark,stud,leaf,leaf_dark,suit,suit_dark,visor,limb,shoe,shoe_accent,antenna
+melanzana:eye_white,pupil,shine,mouth,tongue,glove,teeth,brow,body,body_dark,leaf,leaf_dark,hat,hat_band,glasses,stache,gold,limb,shoe,shoe_accent
