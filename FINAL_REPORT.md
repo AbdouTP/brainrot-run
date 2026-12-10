@@ -29,7 +29,7 @@ Date : 10 décembre 2026
 | Publicités | AdManager : vidéos récompensées (doubler les pièces, seconde chance, bonus quotidien, pièces gratuites), interstitielles limitées (toutes les 3 parties, 90 s minimum, jamais pendant les 2 premières parties ni pendant une course), identifiants de test officiels, fichier de config `AdConfig.asset`, réglages enfants / Familles (contenu G, non personnalisé), consentement UMP + bouton Confidentialité |
 | Achats | architecture Google Play Billing (Unity IAP 4.x) désactivée par défaut, aucune clé secrète, pas de Stripe dans le client, bouton de restauration |
 | Rendu | URP créé automatiquement avec repli Built-in, shaders toon / transparent / ciel, ombres projetées simples (blob), 60 FPS avec option 30 FPS, qualité basse / haute |
-| Android | IL2CPP, ARM64 + ARMv7, Android 7.0 (API 24) minimum, portrait, icône, nom, version 1.0.0, package `com.abdoutp.brainrotrun` modifiable, menus de build APK / AAB, build en ligne de commande, signature par variables d'environnement |
+| Android | IL2CPP, ARM64 + ARMv7, Android 7.1 (API 25) minimum, portrait, icône, nom, version 1.0.0, package `com.abdoutp.brainrotrun` modifiable, menus de build APK / AAB, build en ligne de commande, signature par variables d'environnement |
 | Documentation | README, BUILD_ANDROID (les 8 étapes demandées + AdMob + achats + dépannage), ASSET_LICENSES, CHANGELOG, ce rapport |
 
 ## Fonctionnalités non terminées ou limitées (avec l'alternative mise en place)

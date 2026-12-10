@@ -6,7 +6,7 @@ Ce guide part de zéro. Tu n'as rien à coder : tout se fait avec Unity Hub, des
 - Un PC Windows, macOS ou Linux avec environ 15 Go libres.
 - [Unity Hub](https://unity.com/download).
 - **Unity 6.3 LTS (6000.3.x)** avec le module **Android Build Support** (y compris *OpenJDK* et *Android SDK & NDK Tools*).
-- Un téléphone Android 7.0 ou plus récent (Android 7.0 = API 24, le minimum du projet) et son câble USB.
+- Un téléphone Android 7.1 ou plus récent (Android 7.1 = API 25, le minimum accepté par Unity 6.3) et son câble USB.
 
 ---
 
@@ -25,7 +25,7 @@ Ce guide part de zéro. Tu n'as rien à coder : tout se fait avec Unity Hub, des
 4. Le premier import dure plusieurs minutes (modèles, textures, sons, shaders). C'est normal.
 5. À la fin, le script de configuration se lance tout seul et affiche **« Projet configuré »**. Il règle :
    - le nom (BRAINROT RUN), la société (AbdouTP), le package `com.abdoutp.brainrotrun` et la version 1.0.0 (code 1) ;
-   - IL2CPP, ARM64 + ARMv7, Android 7.0 minimum, orientation portrait, espace couleur Linear ;
+   - IL2CPP, ARM64 + ARMv7, Android 7.1 minimum, orientation portrait, espace couleur Linear ;
    - l'icône, les 5 scènes du build, la qualité, et le pipeline URP.
    Tu peux relancer cette configuration à tout moment avec le menu **BRAINROT RUN > Configure Project**.
 
