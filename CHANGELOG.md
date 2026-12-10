@@ -1,5 +1,16 @@
 # CHANGELOG
 
+## [1.0.1] — 2026-12-10
+
+### Ajouté
+- Build automatique de l'APK sur GitHub Actions (GameCI) : `.github/workflows/build-android.yml`, entrée `BuildScript.BuildApkCI`, guide CI_BUILD.md.
+
+### Corrigé
+- Erreur de compilation sous Unity 6.3 avec URP : `ShadowQuality` ambigu dans BrainrotProjectSetup.
+- API Android minimale passée de 24 à 25 (minimum d'Unity 6.3).
+- Version de l'éditeur fixée à 6000.3.8f1 (image GameCI disponible).
+- Le message « Build réussi » affiche la taille réelle du fichier APK/AAB.
+
 ## [1.0.0] — 2026-12-10
 
 Première version complète du projet Unity BRAINROT RUN.

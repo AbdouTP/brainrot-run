@@ -4,10 +4,10 @@ Date : 10 décembre 2026
 
 ## À lire en premier : ce qui a été vérifié et ce qui ne l'a pas été
 
-- **Unity n'était pas disponible** dans l'environnement où ce projet a été créé (serveur Linux sans Unity, sans .NET officiel et sans SDK Android).
-- Donc **aucun APK ni AAB n'a été généré**, **le projet n'a jamais été ouvert dans l'éditeur Unity**, **aucune compilation par Unity n'a été faite** et **rien n'a été testé sur téléphone**.
-- À la place, des vérifications statiques ont été faites (détail plus bas) : syntaxe C#, vérification des types avec le compilateur Mono contre une **reproduction écrite à la main de l'API Unity** (pas les vraies DLL Unity), validation de toutes les références entre fichiers Unity, lecture de tous les fichiers YAML, contrôle des modèles et des animations.
-- Ces vérifications réduisent fortement le risque d'erreur, mais **ne remplacent pas une compilation dans Unity**. Au premier lancement, il est possible que la Console affiche quelques erreurs ou avertissements liés à des détails de l'API d'Unity 6.3. Le premier build réel se fait sur ton ordinateur, en suivant BUILD_ANDROID.md.
+- **Build réel réussi le 10/12/2026** sur GitHub Actions (GameCI, image `unityci/editor:ubuntu-6000.3.8f1-android-3`) : Unity 6000.3.8f1 a importé le projet, compilé tous les scripts, exécuté la configuration automatique (« 0 erreur, 1 avertissement » : SDK AdMob non installé, donc publicités simulées) et produit `BrainrotRun.apk` (53 Mo, IL2CPP, en 18 min 31 s), joint au run sous l'artefact `BRAINROT_RUN-APK`. Voir CI_BUILD.md.
+- Le premier build CI avait échoué sur une erreur de compilation (`ShadowQuality` ambigu avec URP) ; elle est corrigée, et l'API Android minimale est passée à 25 (minimum d'Unity 6.3).
+- **Pas encore fait** : aucun AAB signé n'a été généré, et **l'APK n'a pas encore été testé sur un téléphone** (le build prouve que le projet compile et s'exporte, pas que tout fonctionne en jeu).
+- Avant ce build, seules des vérifications statiques avaient été faites (détail plus bas) : syntaxe C#, types vérifiés avec le compilateur Mono contre une reproduction de l'API Unity, références entre fichiers Unity, fichiers YAML, modèles et animations.
 
 ---
 
@@ -36,7 +36,7 @@ Date : 10 décembre 2026
 
 Aucune fonctionnalité demandée n'a été supprimée. Certaines sont livrées sous une forme adaptée :
 
-1. **APK / AAB non fournis** : impossible sans Unity. Les menus *BRAINROT RUN > Build* et BUILD_ANDROID.md permettent de les générer en quelques clics.
+1. **APK généré par GitHub Actions, AAB non fourni** : l'APK de test (signé avec une clé de debug) se télécharge depuis l'onglet Actions du dépôt. L'AAB pour Google Play demande ta propre clé de signature (BUILD_ANDROID.md, étape 8).
 2. **Vraies publicités** : le SDK Google Mobile Ads n'est pas inclus (il doit être installé dans ton projet, et le jeu devait compiler sans lui). En attendant, un écran clairement marqué « PUBLICITÉ SIMULÉE » permet de tester les récompenses. Le code AdMob réel (chargement, affichage, consentement UMP, réglages enfants) est écrit, mais il n'a été vérifié qu'avec une reproduction de l'API du plugin, pas avec le vrai SDK.
 3. **Achats réels** : désactivés par défaut, comme demandé. L'adaptateur cible **Unity IAP 4.x** ; avec Unity IAP 5.x, le jeu compile mais reste sans achats réels. Une vérification des reçus côté serveur est recommandée avant une vraie commercialisation (non fournie).
 4. **Style graphique** : modèles low-poly stylisés, créés par script (2 800 à 8 000 faces par personnage), avec des animations procédurales en images clés. C'est cohérent et optimisé pour le mobile, mais ça n'a pas le niveau de détail d'un modèle sculpté à la main par un artiste.

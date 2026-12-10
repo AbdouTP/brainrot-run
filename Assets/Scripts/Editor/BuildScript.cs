@@ -95,7 +95,7 @@ namespace BrainrotRun.Editor
             var summary = report.summary;
             if (summary.result == BuildResult.Succeeded)
             {
-                string msg = "Build réussi : " + Path.GetFullPath(file) + " (" + (summary.totalSize / (1024f * 1024f)).ToString("0.0") + " Mo, " + summary.totalTime.TotalSeconds.ToString("0") + " s)";
+                string msg = "Build réussi : " + Path.GetFullPath(file) + " (" + (new FileInfo(file).Length / (1024f * 1024f)).ToString("0.0") + " Mo, " + summary.totalTime.TotalSeconds.ToString("0") + " s)";
                 Debug.Log("[BRAINROT RUN] " + msg);
                 if (!Application.isBatchMode)
                 {
